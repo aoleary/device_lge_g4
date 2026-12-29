@@ -30,9 +30,9 @@ PRODUCT_MANUFACTURER := LGE
 CLEAN_MODEL := $(PRODUCT_DEVICE:_usu=)
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="p1_global_com-user 6.0 MRA58K 152940055675e release-keys"
+    BuildDesc="p1_global_com-user 6.0 MRA58K 152940055675e release-keys" \
 
-BUILD_FINGERPRINT := "lge/p1_global_com/p1:6.0/MRA58K/152940055675e:user/release-keys"
+    BuildFingerprint=lge/p1_global_com/p1:6.0/MRA58K/152940055675e:user/release-keys
 
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.radio.do_not_init_csvt=1 \

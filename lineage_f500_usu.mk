@@ -30,9 +30,9 @@ PRODUCT_MANUFACTURER := LGE
 CLEAN_MODEL := $(PRODUCT_DEVICE:_usu=)
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="p1_lgu_kr-user 7.0 NRD90U 171770945d928 release-keys"
+    BuildDesc="p1_lgu_kr-user 7.0 NRD90U 171770945d928 release-keys" \
 
-BUILD_FINGERPRINT := "lge/p1_lgu_kr/p1:7.0/NRD90U/171770945d928:user/release-keys"
+    BuildFingerprint=lge/p1_lgu_kr/p1:7.0/NRD90U/171770945d928:user/release-keys
 
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.radio.do_not_init_csvt=1 \

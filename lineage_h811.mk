@@ -31,9 +31,9 @@ CLEAN_MODEL := $(PRODUCT_DEVICE)
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     PRODUCT_NAME="p1_tmo_us" \
-    PRIVATE_BUILD_DESC="p1_tmo_us-user 6.0 MRA58K 1731216298e5b release-keys"
+    BuildDesc="p1_tmo_us-user 6.0 MRA58K 1731216298e5b release-keys" \
 
-BUILD_FINGERPRINT := "lge/p1_tmo_us/p1:6.0/MRA58K/1731216298e5b:user/release-keys"
+    BuildFingerprint=lge/p1_tmo_us/p1:6.0/MRA58K/1731216298e5b:user/release-keys
 
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.radio.do_not_init_csvt=1 \
